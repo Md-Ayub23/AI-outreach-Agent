@@ -1,2 +1,11 @@
+# Environment files
 .env
+.env.*
+# Virtual Environment
+env/
 venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+start.bat/

@@ -1,0 +1,21 @@
+company_name,industry,reason_for_fit
+ZoomInfo,B2B SaaS,High volume of sales contracts for subscriptions across diverse customer segments.
+Drift,B2B SaaS,Fast-paced sales cycles for conversational marketing and sales software requiring rapid contract generation.
+Gainsight,B2B SaaS,Manages complex enterprise customer success subscriptions and renewals with associated legal agreements.
+Pipedrive,B2B SaaS,"Generates frequent sales contracts for its CRM platform, especially for larger team deals and partnerships."
+Intercom,B2B SaaS,Frequent creation of subscription agreements for its customer messaging platform across varied business sizes.
+Freshworks,B2B SaaS,Rapidly growing B2B software vendor with multiple product lines driving high contract volume for new sales and upsells.
+monday.com,B2B SaaS,Enterprise sales for its Work OS platform involve complex deal structures and recurring contracts.
+Apptio,B2B SaaS,Enterprise-focused sales of technology business management software with detailed and often customized contracts.
+Qualtrics,B2B SaaS,"Handles complex enterprise sales for its experience management platform, requiring tailored contracts."
+Slalom Consulting,Professional Services,"High volume of project proposals, statements of work, and master service agreements for diverse client engagements."
+EPAM Systems,IT Services,Global IT consulting and engineering firm frequently drafting service agreements and project contracts.
+Thoughtworks,Software Consulting,Generates numerous project proposals and agile development contracts for complex client solutions.
+Perficient,Digital Consultancy,Creates a high volume of proposals and service agreements for digital transformation projects.
+Genesys,Enterprise Software,"Manages large-scale enterprise deals for customer experience platforms, necessitating complex, custom contracts."
+Pegasystems,Enterprise Software,"Sells sophisticated low-code platforms with extensive customization, leading to complex contractual agreements."
+Veeva Systems,B2B SaaS,"Specializes in life sciences software, involving frequent, highly regulated, and compliant contract generation."
+Couchbase,Enterprise Software,"Handles licensing and service agreements for its NoSQL database, often in enterprise sales environments."
+GitLab,B2B SaaS,"High volume of subscription sales and enterprise agreements for its DevOps platform, including renewals and upgrades."
+ServiceTitan,B2B SaaS,Rapidly scaling B2B SaaS for field service management with a constant need for recurring service agreements and sales contracts.
+Zuora,B2B SaaS,"As a subscription management platform, its own sales processes involve drafting varied and frequent subscription contracts."
